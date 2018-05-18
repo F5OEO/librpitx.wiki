@@ -12,3 +12,4 @@ https://github.com/raspberrypi/linux/blob/rpi-4.14.y/arch/arm/boot/dts/bcm283x.d
 
 Registers : https://github.com/msperl/rpi-registers/blob/master/md/Region_CM.md#cm_dsi0hsck
 
+[Use librpitx for your project ](/F5OEO/librpitx/wiki/developp)
