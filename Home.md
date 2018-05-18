@@ -5,7 +5,7 @@ Librpitx is a library to allow abstraction of GPIO,Clock registers for RF genera
 This library is written for a userland purpose and need superuser rights(need sudo).  
 
 ## Usefull referenced documentation
-Kernel clock management implementation : https://github.com/raspberrypi/linux/blob/76527b4e6a5dbe55e0b2d8ab533c2388b36c86be/drivers/clk/bcm/clk-bcm2835.c 
+Kernel clock management implementation : https://github.com/raspberrypi/linux/blob/9995a0dfd379cfb98d126a50c7da4af750deddeb/drivers/clk/bcm/clk-bcm2835.c
 
 Device Tree at boot which :
 https://github.com/raspberrypi/linux/blob/rpi-4.14.y/arch/arm/boot/dts/bcm283x.dtsi
